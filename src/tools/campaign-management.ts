@@ -37,7 +37,7 @@ export const createCampaignGroupTool: Tool = {
       dailyBudgetCurrency: { type: 'string', description: 'Daily budget currency code' },
       objectiveType: {
         type: 'string',
-        enum: ['BRAND_AWARENESS', 'ENGAGEMENT', 'JOB_APPLICANTS', 'LEAD_GENERATION', 'WEBSITE_CONVERSIONS', 'WEBSITE_VISIT', 'VIDEO_VIEWS'],
+        enum: ['BRAND_AWARENESS', 'ENGAGEMENT', 'JOB_APPLICANTS', 'LEAD_GENERATION', 'WEBSITE_CONVERSION', 'WEBSITE_VISIT', 'VIDEO_VIEWS'],
         description: 'Campaign group objective type. Immutable once set. All campaigns in the group inherit this objective.',
       },
     },
@@ -198,7 +198,7 @@ export const createCampaignTool: Tool = {
       campaignGroupId: { type: 'string', description: 'Campaign group ID to place this campaign under' },
       objectiveType: {
         type: 'string',
-        enum: ['BRAND_AWARENESS', 'ENGAGEMENT', 'JOB_APPLICANTS', 'LEAD_GENERATION', 'WEBSITE_CONVERSIONS', 'WEBSITE_VISIT', 'VIDEO_VIEWS'],
+        enum: ['BRAND_AWARENESS', 'ENGAGEMENT', 'JOB_APPLICANTS', 'LEAD_GENERATION', 'WEBSITE_CONVERSION', 'WEBSITE_VISIT', 'VIDEO_VIEWS'],
         description: 'Campaign objective type',
       },
       type: {
@@ -553,7 +553,7 @@ export const createInlineAdTool: Tool = {
         description: 'URN of the image or video to use (e.g., urn:li:image:C5510AQE... or urn:li:video:C5510AQE...). Upload media first via LinkedIn\'s media upload APIs.',
       },
       mediaTitle: { type: 'string', description: 'Title for the media (displayed as headline for videos)' },
-      landingPageUrl: { type: 'string', description: 'Landing page URL for the ad. Required for WEBSITE_VISIT and WEBSITE_CONVERSIONS campaign objectives.' },
+      landingPageUrl: { type: 'string', description: 'Landing page URL for the ad. Required for WEBSITE_VISIT and WEBSITE_CONVERSION campaign objectives.' },
       callToActionLabel: {
         type: 'string',
         enum: ['APPLY', 'DOWNLOAD', 'VIEW_QUOTE', 'LEARN_MORE', 'SIGN_UP', 'SUBSCRIBE', 'REGISTER', 'REQUEST_DEMO', 'JOIN', 'ATTEND'],
